@@ -27,7 +27,7 @@ export const projects: Project[] = [
 		stack: ['TypeScript', 'React', 'Redux', 'Thunk', 'Reselect', 'Router', 'Leaflet', 'Jest'],
 		demoUrl: 'https://nothingvrs.github.io/479791-six-cities-3/',
 		codeUrl: 'https://github.com/Nothingvrs/479791-six-cities-3',
-		screenshot: '/screenshots/six-cities.png',
+		 screenshot: `${import.meta.env.BASE_URL}screenshots/six-cities.png`,
 		featured: true,
 	},
 	{
@@ -41,9 +41,9 @@ export const projects: Project[] = [
 		result: 'Полный пользовательский сценарий: вход → поиск → карточка → выход. Деплой на GitHub Pages.',
 		role: 'Фронтенд целиком: API-слой, Redux Toolkit, UI-флоу',
 		stack: ['React 18', 'TypeScript', 'Redux Toolkit', 'React Router 6', 'Vite', 'CSS Modules'],
-		demoUrl: 'https://nothingvrs.github.io/kinoteatr/',
+		demoUrl: 'https://nothingvrs.github.io/Kinoteatr/',
 		codeUrl: 'https://github.com/Nothingvrs/kinoteatr',
-		screenshot: '/screenshots/kinoteatr.png',
+		 screenshot: `${import.meta.env.BASE_URL}screenshots/kinoteatr.png`,
 		featured: true,
 	},
 	{
@@ -58,7 +58,7 @@ export const projects: Project[] = [
 		role: 'Весь проект: ML-пайплайн, бэкенд, фронтенд',
 		stack: ['React 19', 'TypeScript', 'Tailwind', 'FastAPI', 'PyTorch', 'EfficientNet'],
 		codeUrl: 'https://github.com/Nothingvrs/MyFonts',
-		screenshot: '/screenshots/myfonts.png',
+		 screenshot: `${import.meta.env.BASE_URL}screenshots/myfonts.png`,
 		featured: true,
 	},
 	{
@@ -72,7 +72,7 @@ export const projects: Project[] = [
 		result: 'Продакшен-интерфейс в рабочем продукте школы (демо закрыто авторизацией).',
 		role: 'Фронтенд личного кабинета',
 		stack: ['JavaScript', 'SPA', 'REST API'],
-		screenshot: '/screenshots/artraskraski.png',
+		 screenshot: `${import.meta.env.BASE_URL}screenshots/artraskraski.png`,
 		featured: true,
 	},
 	{
@@ -88,7 +88,7 @@ export const projects: Project[] = [
 		stack: ['JavaScript', 'ES-модули', 'CSS', 'LocalStorage', 'Node (тесты)'],
 		demoUrl: 'https://nothingvrs.github.io/479791-taskmanager-10/',
 		codeUrl: 'https://github.com/Nothingvrs/479791-taskmanager-10',
-		screenshot: '/screenshots/taskmanager.png',
+		 screenshot: `${import.meta.env.BASE_URL}screenshots/taskmanager.png`,
 		featured: true,
 	},
 ]

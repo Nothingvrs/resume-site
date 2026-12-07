@@ -1,11 +1,17 @@
 import styles from './About.module.css'
 
 const certificates = [
-	{ name: 'HTML Academy — интенсив по фронтенду', file: '/certificates/cert-1.png' },
-	{ name: 'HTML Academy — дополнительные курсы', file: '/certificates/cert-2.png' },
+	{ name: 'HTML Academy — интенсив по фронтенду', file: 'certificates/479791.pdf' },
+	{ name: 'HTML Academy — курс 2', file: 'certificates/479791 (1).pdf' },
+	{ name: 'HTML Academy — курс 3', file: 'certificates/479791 (2).pdf' },
+	{ name: 'HTML Academy — курс 4', file: 'certificates/479791 (3).pdf' },
+	{ name: 'HTML Academy — курс 5', file: 'certificates/479791 (4).pdf' },
+	{ name: 'HTML Academy — курс 6', file: 'certificates/479791(5).pdf' },
 ]
 
 export default function About() {
+	const base = import.meta.env.BASE_URL
+
 	return (
 		<section className={`section ${styles.section}`} id='about'>
 			<div className={`container ${styles.grid}`}>
@@ -37,7 +43,11 @@ export default function About() {
 					<ul className={styles.certs}>
 						{certificates.map((cert) => (
 							<li key={cert.file}>
-								<a href={cert.file} target='_blank' rel='noreferrer'>
+								<a
+									href={`${base}${encodeURI(cert.file)}`}
+									target='_blank'
+									rel='noreferrer'
+								>
 									{cert.name}
 								</a>
 							</li>
