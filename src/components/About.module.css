@@ -1,0 +1,57 @@
+.section {
+	background: var(--surface);
+	border-block: 1px solid var(--border)
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+	gap: 3rem;
+	align-items: start
+}
+
+.grid p {
+	color: var(--text-muted)
+}
+
+.aside {
+	background: var(--bg);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 1.5rem
+}
+
+.photo {
+	aspect-ratio: 1;
+	border-radius: 50%;
+	width: 140px;
+	background: var(--accent-soft);
+	color: var(--accent-text);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--font-mono);
+	margin-bottom: 1.25rem
+}
+
+.aside h3 {
+	font-size: 1.05rem
+}
+
+.certs {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 0.55rem
+}
+
+.certs a {
+	font-weight: 600
+}
+
+@media (max-width: 800px) {
+	.grid {
+		grid-template-columns: 1fr
+	}
+}

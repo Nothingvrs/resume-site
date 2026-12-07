@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Роман Верещагин — Frontend-разработчик — Резюме</title>
+		<style>
+			@page {
+				margin: 18mm 16mm
+			}
+
+			* {
+				box-sizing: border-box
+			}
+
+			body {
+				font-family: 'Segoe UI', Arial, sans-serif;
+				color: #1b2a1f;
+				line-height: 1.45;
+				margin: 0;
+				font-size: 10.5pt
+			}
+
+			h1 {
+				font-size: 22pt;
+				color: #1b4332;
+				margin: 0 0 2mm
+			}
+
+			h2 {
+				font-size: 12pt;
+				color: #1b4332;
+				border-bottom: 2px solid #2f9e44;
+				padding-bottom: 1.5mm;
+				margin: 7mm 0 3mm;
+				text-transform: uppercase;
+				letter-spacing: 0.04em
+			}
+
+			h3 {
+				font-size: 11pt;
+				margin: 0 0 1mm
+			}
+
+			p {
+				margin: 0 0 2.5mm
+			}
+
+			.role {
+				color: #2f9e44;
+				font-size: 12pt;
+				font-weight: 600;
+				margin: 0 0 2mm
+			}
+
+			.contacts {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 2mm 8mm;
+				font-size: 10pt;
+				margin-bottom: 2mm
+			}
+
+			.contacts span {
+				white-space: nowrap
+			}
+
+			.meta {
+				color: #4a5c50;
+				font-size: 10pt
+			}
+
+			.job {
+				margin-bottom: 5mm
+			}
+
+			.job-head {
+				display: flex;
+				justify-content: space-between;
+				gap: 6mm;
+				align-items: baseline
+			}
+
+			.period {
+				color: #2f9e44;
+				font-family: Consolas, monospace;
+				font-size: 9.5pt;
+				white-space: nowrap
+			}
+
+			ul {
+				margin: 1.5mm 0 0;
+				padding-left: 5mm
+			}
+
+			li {
+				margin-bottom: 1mm
+			}
+
+			.skills-grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 2mm 8mm
+			}
+
+			.skills-grid p {
+				margin: 0
+			}
+
+			.skills-grid strong {
+				color: #1b4332
+			}
+
+			.project {
+				margin-bottom: 3.5mm
+			}
+
+			.project strong {
+				color: #1b4332
+			}
+
+			.tag {
+				color: #4a5c50
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Роман Верещагин</h1>
+		<p class="role">Frontend-разработчик</p>
+
+		<div class="contacts">
+			<span>Email: b00M_vrs@mail.ru</span>
+			<span>Telegram: @nothingvrs</span>
+			<span>GitHub: github.com/Nothingvrs</span>
+			<span>HH: kirov.hh.ru</span>
+		</div>
+		<p class="meta">
+			Делаю адаптивные интерфейсы на React: от макета до деплоя. 6 лет в онлайн-школах —
+			автоматизация, интеграции, работа в проде. Сейчас целенаправленно во фронтенде.
+		</p>
+
+		<h2>Опыт</h2>
+
+		<div class="job">
+			<div class="job-head">
+				<h3>Skillberry, ChessFord, НИИ Эврика, Айтик</h3>
+				<span class="period">Февраль 2020 — сейчас</span>
+			</div>
+			<p>Автоматизация и интеграции в онлайн-школах</p>
+			<ul>
+				<li>Подключение и сопровождение лендингов (PlatformLP) к процессам школ</li>
+				<li>Автоматизация на GetCourse: импорты, процессы, сценарии</li>
+				<li>Интеграции сервисов через API и веб-хуки (Albato и др.)</li>
+				<li>Через автоматизированные процессы прошли десятки тысяч заказов</li>
+				<li>Фронтенд в проде: личный кабинет «АртРаскраски»</li>
+			</ul>
+		</div>
+
+		<div class="job">
+			<div class="job-head">
+				<h3>HTML Academy</h3>
+				<span class="period">Обучение</span>
+			</div>
+			<p>Системная подготовка по фронтенду: HTML, CSS, JavaScript, React. Учебные проекты
+				выросли в портфолио с живыми демо и тестами.</p>
+		</div>
+
+		<h2>Ключевые проекты</h2>
+
+		<div class="project">
+			<p>
+				<strong>Six Cities</strong>
+				<span class="tag">— TypeScript, React, Redux, Jest</span><br />
+				Заменил мёртвый учебный API мок-сервером, починил карты и деплой. 30 зелёных тестов,
+				живое демо на GitHub Pages.
+			</p>
+		</div>
+
+		<div class="project">
+			<p>
+				<strong>Кинотеатр</strong>
+				<span class="tag">— React 18, TypeScript, Redux Toolkit, Vite</span><br />
+				Поиск фильмов через API «ПоискКино»: auth-флоу, карточки, сезоны сериалов. Полный
+				сценарий вход → поиск → карточка.
+			</p>
+		</div>
+
+		<div class="project">
+			<p>
+				<strong>MyFonts</strong>
+				<span class="tag">— React, FastAPI, PyTorch</span><br />
+				Определение кириллического шрифта по скриншоту. CNN (EfficientNet-B0), 20 семейств,
+				94% val accuracy.
+			</p>
+		</div>
+
+		<div class="project">
+			<p>
+				<strong>АртРаскраски</strong>
+				<span class="tag">— JavaScript, SPA, REST API</span><br />
+				Личный кабинет каталога раскрасок для онлайн-школы: поиск, категории, избранное,
+				печать. Продакшен.
+			</p>
+		</div>
+
+		<div class="project">
+			<p>
+				<strong>Task Manager</strong>
+				<span class="tag">— JavaScript, ES-модули</span><br />
+				Канбан-доска на чистом JS без сборщика: фильтры, редактирование, повторы, localStorage.
+			</p>
+		</div>
+
+		<h2>Навыки</h2>
+		<div class="skills-grid">
+			<p><strong>Языки:</strong> HTML/CSS, JavaScript, TypeScript</p>
+			<p><strong>Фронтенд:</strong> React, Redux/RTK, React Router, Vite, CSS Modules, Tailwind</p>
+			<p><strong>Инструменты:</strong> Git, Jest, Node.js, Webpack, Gulp</p>
+			<p><strong>Практики:</strong> адаптив, доступность, тесты, REST API</p>
+		</div>
+
+		<h2>Образование</h2>
+		<p>HTML Academy — интенсивы и практика по фронтенду</p>
+	</body>
+</html>

@@ -1,0 +1,341 @@
+- generic [ref=e2]:
+  - link "Перейти к содержимому" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Роман Верещагин" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+      - link "Связаться" [ref=e7] [cursor=pointer]:
+        - /url: "#contacts"
+  - main [ref=e8]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: Frontend-разработчик
+      - 'heading "Делаю адаптивные интерфейсы на React: от макета до деплоя" [level=1] [ref=e12]': Делаю адаптивные интерфейсы на React:от макета до деплоя
+      - paragraph [ref=e13]: "6 лет в онлайн-школах: автоматизация, интеграции, работа в проде. Сейчас целенаправленно во фронтенде — с реальными проектами, тестами и живыми демо."
+      - generic [ref=e14]:
+        - link "Смотреть проекты" [ref=e15] [cursor=pointer]:
+          - /url: "#projects"
+        - link "Скачать резюме PDF" [ref=e16] [cursor=pointer]:
+          - /url: /resume.pdf
+      - list "Стек" [ref=e17]:
+        - listitem [ref=e18]: React
+        - listitem [ref=e19]: TypeScript
+        - listitem [ref=e20]: JavaScript
+        - listitem [ref=e21]: HTML/CSS
+        - listitem [ref=e22]: Vite
+    - generic [ref=e24]:
+      - heading "Проекты" [level=2] [ref=e25]
+      - paragraph [ref=e26]: Кейсы с задачей, решением и результатом. Сначала сильные — с живыми демо и видимым кодом.
+      - generic [ref=e27]:
+        - article [ref=e28]:
+          - img "Скриншот проекта Six Cities" [ref=e30]
+          - generic [ref=e31]:
+            - heading "Six Cities" [level=3] [ref=e32]
+            - paragraph [ref=e33]: "Поиск жилья в шести городах: карты, фильтры, избранное"
+            - generic [ref=e34]:
+              - generic [ref=e35]:
+                - term [ref=e36]: Задача
+                - definition [ref=e37]: Учебный проект был привязан к мёртвому учебному API — демо не работало, показывать было нечего.
+              - generic [ref=e38]:
+                - term [ref=e39]: Что сделал
+                - definition [ref=e40]: Заменил бэкенд мок-сервером на axios-адаптере (18 объявлений, комментарии, демо-вход), перевёл маршрутизацию на HashRouter, починил карты (OSM вместо CARTO с ключом), подготовил деплой.
+              - generic [ref=e41]:
+                - term [ref=e42]: Результат
+                - definition [ref=e43]: Живое демо на GitHub Pages, 30 зелёных тестов (Jest/Enzyme), адаптивный интерфейс.
+              - generic [ref=e44]:
+                - term [ref=e45]: Роль
+                - definition [ref=e46]: "Весь цикл: архитектура моков, доработки UI, тесты, деплой"
+            - list [ref=e47]:
+              - listitem [ref=e48]: TypeScript
+              - listitem [ref=e49]: React
+              - listitem [ref=e50]: Redux
+              - listitem [ref=e51]: Thunk
+              - listitem [ref=e52]: Reselect
+              - listitem [ref=e53]: Router
+              - listitem [ref=e54]: Leaflet
+              - listitem [ref=e55]: Jest
+            - generic [ref=e56]:
+              - link "Demo" [ref=e57] [cursor=pointer]:
+                - /url: https://nothingvrs.github.io/479791-six-cities-3/
+              - link "Code" [ref=e58] [cursor=pointer]:
+                - /url: https://github.com/Nothingvrs/479791-six-cities-3
+        - article [ref=e59]:
+          - img "Скриншот проекта Кинотеатр" [ref=e61]
+          - generic [ref=e62]:
+            - heading "Кинотеатр" [level=3] [ref=e63]
+            - paragraph [ref=e64]: Поиск фильмов и сериалов через API «ПоискКино»
+            - generic [ref=e65]:
+              - generic [ref=e66]:
+                - term [ref=e67]: Задача
+                - definition [ref=e68]: "Проект жил на учебном API и не показывал ничего полезного: ни логотипа, ни данных о съёмочной группе."
+              - generic [ref=e69]:
+                - term [ref=e70]: Что сделал
+                - definition [ref=e71]: Перевёл на рабочий API (поиск, карточка фильма, сезоны сериалов), добавил auth-флоу, логотип-словомарк, режиссёра и актёров, для сериалов — сезоны и серии вместо длительности.
+              - generic [ref=e72]:
+                - term [ref=e73]: Результат
+                - definition [ref=e74]: "Полный пользовательский сценарий: вход → поиск → карточка → выход. Деплой на GitHub Pages."
+              - generic [ref=e75]:
+                - term [ref=e76]: Роль
+                - definition [ref=e77]: "Фронтенд целиком: API-слой, Redux Toolkit, UI-флоу"
+            - list [ref=e78]:
+              - listitem [ref=e79]: React 18
+              - listitem [ref=e80]: TypeScript
+              - listitem [ref=e81]: Redux Toolkit
+              - listitem [ref=e82]: React Router 6
+              - listitem [ref=e83]: Vite
+              - listitem [ref=e84]: CSS Modules
+            - generic [ref=e85]:
+              - link "Demo" [ref=e86] [cursor=pointer]:
+                - /url: https://nothingvrs.github.io/kinoteatr/
+              - link "Code" [ref=e87] [cursor=pointer]:
+                - /url: https://github.com/Nothingvrs/kinoteatr
+        - article [ref=e88]:
+          - img "Скриншот проекта MyFonts" [ref=e90]
+          - generic [ref=e91]:
+            - heading "MyFonts" [level=3] [ref=e92]
+            - paragraph [ref=e93]: Определение кириллического шрифта по скриншоту
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - term [ref=e96]: Задача
+                - definition [ref=e97]: OCR плохо распознаёт кириллицу на разнородных шрифтах — сервисы определения шрифтов для русского текста практически не работают.
+              - generic [ref=e98]:
+                - term [ref=e99]: Что сделал
+                - definition [ref=e100]: "Спроектировал full-stack-сервис: CNN (EfficientNet-B0) с multi-scale patch extraction и weighted voting, FastAPI-бэкенд, React-фронтенд с drag&drop. Сгенерировал синтетический датасет, обучил модель на 20 шрифтовых семействах."
+              - generic [ref=e101]:
+                - term [ref=e102]: Результат
+                - definition [ref=e103]: "94% val accuracy, 93.4% top-1 на новых фразах. Рабочий сервис: загрузка → топ-5 шрифтов с уверенностью."
+              - generic [ref=e104]:
+                - term [ref=e105]: Роль
+                - definition [ref=e106]: "Весь проект: ML-пайплайн, бэкенд, фронтенд"
+            - list [ref=e107]:
+              - listitem [ref=e108]: React 19
+              - listitem [ref=e109]: TypeScript
+              - listitem [ref=e110]: Tailwind
+              - listitem [ref=e111]: FastAPI
+              - listitem [ref=e112]: PyTorch
+              - listitem [ref=e113]: EfficientNet
+            - generic [ref=e114]:
+              - link "Code" [ref=e115] [cursor=pointer]:
+                - /url: https://github.com/Nothingvrs/MyFonts
+              - generic [ref=e116]: Live-demo по запросу (нужен GPU-бэкенд)
+        - article [ref=e117]:
+          - img "Скриншот проекта АртРаскраски" [ref=e119]
+          - generic [ref=e120]:
+            - heading "АртРаскраски" [level=3] [ref=e121]
+            - paragraph [ref=e122]: Каталог детских раскрасок для онлайн-школы
+            - generic [ref=e123]:
+              - generic [ref=e124]:
+                - term [ref=e125]: Задача
+                - definition [ref=e126]: "Школе нужен личный кабинет с каталогом раскрасок: поиск, категории, избранное, скачивание и печать."
+              - generic [ref=e127]:
+                - term [ref=e128]: Что сделал
+                - definition [ref=e129]: "Сделал фронтенд кабинета: каталог с фильтрами по категориям, карточки с действиями «Скачать»/«Печать», избранное, авторизация."
+              - generic [ref=e130]:
+                - term [ref=e131]: Результат
+                - definition [ref=e132]: Продакшен-интерфейс в рабочем продукте школы (демо закрыто авторизацией).
+              - generic [ref=e133]:
+                - term [ref=e134]: Роль
+                - definition [ref=e135]: Фронтенд личного кабинета
+            - list [ref=e136]:
+              - listitem [ref=e137]: JavaScript
+              - listitem [ref=e138]: SPA
+              - listitem [ref=e139]: REST API
+            - generic [ref=e140]: Демо закрыто авторизацией
+        - article [ref=e142]:
+          - img "Скриншот проекта Task Manager" [ref=e144]
+          - generic [ref=e145]:
+            - heading "Task Manager" [level=3] [ref=e146]
+            - paragraph [ref=e147]: Канбан-доска задач на чистом JS
+            - generic [ref=e148]:
+              - generic [ref=e149]:
+                - term [ref=e150]: Задача
+                - definition [ref=e151]: "Учебный шаблон без логики: статичная доска, которую нельзя было использовать."
+              - generic [ref=e152]:
+                - term [ref=e153]: Что сделал
+                - definition [ref=e154]: "Написал MVP на нативных ES-модулях без сборщика: фильтры со счётчиками, сортировка, редактирование карточек, повторы, хештеги, дедлайны, localStorage."
+              - generic [ref=e155]:
+                - term [ref=e156]: Результат
+                - definition [ref=e157]: Полностью рабочее приложение с демо-данными, юнит-тесты логики, деплой на GitHub Pages.
+              - generic [ref=e158]:
+                - term [ref=e159]: Роль
+                - definition [ref=e160]: Вся логика и UI
+            - list [ref=e161]:
+              - listitem [ref=e162]: JavaScript
+              - listitem [ref=e163]: ES-модули
+              - listitem [ref=e164]: CSS
+              - listitem [ref=e165]: LocalStorage
+              - listitem [ref=e166]: Node (тесты)
+            - generic [ref=e167]:
+              - link "Demo" [ref=e168] [cursor=pointer]:
+                - /url: https://nothingvrs.github.io/479791-taskmanager-10/
+              - link "Code" [ref=e169] [cursor=pointer]:
+                - /url: https://github.com/Nothingvrs/479791-taskmanager-10
+      - heading "Ещё проекты" [level=3] [ref=e170]
+      - list [ref=e171]:
+        - listitem [ref=e172]:
+          - strong [ref=e173]: Keksobooking
+          - text: — Карта объявлений с фильтрами и формой (JS, Leaflet)
+          - link "Demo" [ref=e174] [cursor=pointer]:
+            - /url: https://nothingvrs.github.io/479791-keksobooking-18/
+          - text: ·
+          - link "Code" [ref=e175] [cursor=pointer]:
+            - /url: https://github.com/Nothingvrs/479791-keksobooking-18
+        - listitem [ref=e176]:
+          - strong [ref=e177]: Pink
+          - text: — Адаптивный мультистраничник (HTML, LESS, Gulp)
+          - link "Demo" [ref=e178] [cursor=pointer]:
+            - /url: https://nothingvrs.github.io/Pink/
+          - text: ·
+          - link "Code" [ref=e179] [cursor=pointer]:
+            - /url: https://github.com/Nothingvrs/Pink
+        - listitem [ref=e180]:
+          - strong [ref=e181]: Sedona
+          - text: — Многостраничный сайт туристического города (HTML/CSS)
+          - link "Demo" [ref=e182] [cursor=pointer]:
+            - /url: https://nothingvrs.github.io/Sedona/
+          - text: ·
+          - link "Code" [ref=e183] [cursor=pointer]:
+            - /url: https://github.com/Nothingvrs/Sedona
+        - listitem [ref=e184]:
+          - strong [ref=e185]: Big Smak
+          - text: — Сайт доставки пиццерии (коммерческий проект)
+          - link "Demo" [ref=e186] [cursor=pointer]:
+            - /url: https://бигсмакпицца.рф/
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - heading "Обо мне" [level=2] [ref=e190]
+        - paragraph [ref=e191]: "Начинал с самостоятельной вёрстки и сайтов на WordPress. Потом — системное обучение (HTML Academy) и работа в крупных онлайн-школах: лендинги, автоматизация, интеграции."
+        - paragraph [ref=e192]: Работая, продолжал учиться на курсах и самостоятельно. Заинтересовался ИИ — дообучал CNN-модель на своём железе (MyFonts), упёрся в мощность GPU, но довёл проект до рабочего сервиса.
+        - paragraph [ref=e193]: "Сейчас целенаправленно иду во фронтенд: хочу делать интерфейсы, а не только их подключать и автоматизировать вокруг. Из рабочего опыта приношу дисциплину сроков, ответственность за прод и понимание, как продукт живёт после деплоя."
+      - complementary [ref=e194]:
+        - generic [ref=e196]: Фото
+        - heading "Сертификаты" [level=3] [ref=e197]
+        - list [ref=e198]:
+          - listitem [ref=e199]:
+            - link "HTML Academy — интенсив по фронтенду" [ref=e200] [cursor=pointer]:
+              - /url: /certificates/cert-1.png
+          - listitem [ref=e201]:
+            - link "HTML Academy — дополнительные курсы" [ref=e202] [cursor=pointer]:
+              - /url: /certificates/cert-2.png
+    - generic [ref=e204]:
+      - heading "Навыки" [level=2] [ref=e205]
+      - paragraph [ref=e206]: "Без процентов — только то, чем реально пользуюсь. Маркировка: владею / использую / знаком."
+      - generic [ref=e207]:
+        - generic [ref=e208]:
+          - heading "Языки" [level=3] [ref=e209]
+          - list [ref=e210]:
+            - listitem [ref=e211]:
+              - generic [ref=e212]: HTML / CSS
+              - emphasis [ref=e213]: владею
+            - listitem [ref=e214]:
+              - generic [ref=e215]: JavaScript
+              - emphasis [ref=e216]: владею
+            - listitem [ref=e217]:
+              - generic [ref=e218]: TypeScript
+              - emphasis [ref=e219]: использую
+        - generic [ref=e220]:
+          - heading "Фронтенд" [level=3] [ref=e221]
+          - list [ref=e222]:
+            - listitem [ref=e223]:
+              - generic [ref=e224]: React
+              - emphasis [ref=e225]: владею
+            - listitem [ref=e226]:
+              - generic [ref=e227]: Redux / RTK
+              - emphasis [ref=e228]: использую
+            - listitem [ref=e229]:
+              - generic [ref=e230]: React Router
+              - emphasis [ref=e231]: использую
+            - listitem [ref=e232]:
+              - generic [ref=e233]: Vite
+              - emphasis [ref=e234]: использую
+            - listitem [ref=e235]:
+              - generic [ref=e236]: CSS Modules / Tailwind
+              - emphasis [ref=e237]: использую
+        - generic [ref=e238]:
+          - heading "Инструменты" [level=3] [ref=e239]
+          - list [ref=e240]:
+            - listitem [ref=e241]:
+              - generic [ref=e242]: Git / GitHub
+              - emphasis [ref=e243]: владею
+            - listitem [ref=e244]:
+              - generic [ref=e245]: Jest
+              - emphasis [ref=e246]: использую
+            - listitem [ref=e247]:
+              - generic [ref=e248]: Webpack / Gulp
+              - emphasis [ref=e249]: знаком
+            - listitem [ref=e250]:
+              - generic [ref=e251]: Node.js
+              - emphasis [ref=e252]: использую
+        - generic [ref=e253]:
+          - heading "Практики" [level=3] [ref=e254]
+          - list [ref=e255]:
+            - listitem [ref=e256]:
+              - generic [ref=e257]: Адаптив
+              - emphasis [ref=e258]: владею
+            - listitem [ref=e259]:
+              - generic [ref=e260]: Доступность (a11y)
+              - emphasis [ref=e261]: использую
+            - listitem [ref=e262]:
+              - generic [ref=e263]: Тесты
+              - emphasis [ref=e264]: использую
+            - listitem [ref=e265]:
+              - generic [ref=e266]: REST API
+              - emphasis [ref=e267]: использую
+    - generic [ref=e269]:
+      - heading "Опыт" [level=2] [ref=e270]
+      - paragraph [ref=e271]: Онлайн-школы дали продакшен-дисциплину. Фронтенд — то, куда иду целенаправленно, и проекты выше это подтверждают.
+      - generic [ref=e272]:
+        - article [ref=e273]:
+          - generic [ref=e274]:
+            - heading "Skillberry, ChessFord, НИИ Эврика, Айтик" [level=3] [ref=e275]
+            - paragraph [ref=e276]: Февраль 2020 — сейчас
+          - paragraph [ref=e277]: Автоматизация и интеграции в онлайн-школах
+          - list [ref=e278]:
+            - listitem [ref=e279]: Подключение и сопровождение лендингов (PlatformLP) к процессам школ
+            - listitem [ref=e280]: "Автоматизация на GetCourse: импорты, процессы, сценарии"
+            - listitem [ref=e281]: Интеграции сервисов через API и веб-хуки (Albato и др.)
+            - listitem [ref=e282]: Через автоматизированные процессы прошли десятки тысяч заказов
+            - listitem [ref=e283]: "Единственный фронтенд в проде: личный кабинет «АртРаскраски»"
+        - article [ref=e284]:
+          - generic [ref=e285]:
+            - heading "HTML Academy" [level=3] [ref=e286]
+            - paragraph [ref=e287]: Обучение
+          - paragraph [ref=e288]: Системная подготовка по фронтенду
+          - list [ref=e289]:
+            - listitem [ref=e290]: Интенсивы и практика по HTML, CSS, JavaScript, React
+            - listitem [ref=e291]: Учебные проекты выросли в портфолио с демо и тестами
+    - generic [ref=e293]:
+      - heading "Контакты" [level=2] [ref=e294]
+      - paragraph [ref=e295]: Открыт к предложениям по фронтенд-разработке. Пишите — отвечу в течение дня.
+      - list [ref=e296]:
+        - listitem [ref=e297]:
+          - generic [ref=e298]: Email
+          - link "b00M_vrs@mail.ru" [ref=e299] [cursor=pointer]:
+            - /url: mailto:b00M_vrs@mail.ru
+        - listitem [ref=e300]:
+          - generic [ref=e301]: Telegram
+          - link "@nothingvrs" [ref=e302] [cursor=pointer]:
+            - /url: https://t.me/nothingvrs
+        - listitem [ref=e303]:
+          - generic [ref=e304]: GitHub
+          - link "Nothingvrs" [ref=e305] [cursor=pointer]:
+            - /url: https://github.com/Nothingvrs
+        - listitem [ref=e306]:
+          - generic [ref=e307]: HH
+          - link "Резюме на hh.ru" [ref=e308] [cursor=pointer]:
+            - /url: https://kirov.hh.ru/resume/72adc64cff058d6fef0039ed1f4e397635446d?hhtmFrom=profile
+      - generic [ref=e309]:
+        - link "Написать на почту" [ref=e310] [cursor=pointer]:
+          - /url: mailto:b00M_vrs@mail.ru
+        - link "Скачать PDF-резюме" [ref=e311] [cursor=pointer]:
+          - /url: /resume.pdf
+  - contentinfo [ref=e312]:
+    - generic [ref=e313]:
+      - paragraph [ref=e314]: © 2026 Роман Верещагин
+      - navigation "Ссылки" [ref=e315]:
+        - link "GitHub" [ref=e316] [cursor=pointer]:
+          - /url: https://github.com/Nothingvrs
+        - link "Telegram" [ref=e317] [cursor=pointer]:
+          - /url: https://t.me/nothingvrs
+        - link "HH" [ref=e318] [cursor=pointer]:
+          - /url: https://kirov.hh.ru/resume/72adc64cff058d6fef0039ed1f4e397635446d?hhtmFrom=profile

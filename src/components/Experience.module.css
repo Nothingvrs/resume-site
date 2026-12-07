@@ -1,0 +1,52 @@
+.section {
+	background: var(--surface);
+	border-block: 1px solid var(--border)
+}
+
+.list {
+	display: grid;
+	gap: 1.25rem;
+	margin-top: 2.25rem
+}
+
+.job {
+	background: var(--bg);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 1.5rem
+}
+
+.job header {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.5rem 1.5rem;
+	align-items: baseline
+}
+
+.job h3 {
+	font-size: 1.15rem;
+	margin: 0
+}
+
+.period {
+	font-family: var(--font-mono);
+	font-size: 0.82rem;
+	color: var(--accent-text);
+	margin: 0
+}
+
+.role {
+	font-weight: 600;
+	margin: 0.65rem 0
+}
+
+.job ul {
+	margin: 0;
+	padding-left: 1.15rem;
+	color: var(--text-muted)
+}
+
+.job li {
+	margin-bottom: 0.35rem
+}

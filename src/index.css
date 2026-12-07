@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+	--bg: #f7faf7;
+	--bg-soft: #eef5ee;
+	--surface: #ffffff;
+	--text: #1b2a1f;
+	--text-muted: #4a5c50;
+	--heading: #1b4332;
+	--accent: #2f9e44;
+	--accent-hover: #278a3b;
+	--accent-text: #217a33;
+	--accent-soft: #e7f5e9;
+	--border: #d5e3d7;
+	--shadow: 0 8px 24px rgba(27, 67, 50, 0.08);
+	--radius: 14px;
+	--font-sans: 'Manrope', system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
+	--max-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box
+}
+
+html {
+	scroll-behavior: smooth;
+	overflow-x: hidden
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-sans);
+	color: var(--text);
+	background: var(--bg);
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+	overflow-x: hidden
+}
+
+img {
+	max-width: 100%;
+	display: block
+}
+
+a {
+	color: var(--accent-text);
+	text-decoration: none
+}
+
+a:hover {
+	color: var(--accent-hover)
+}
+
+h1,
+h2,
+h3,
+h4 {
+	color: var(--heading);
+	line-height: 1.2;
+	margin: 0 0 0.5em
+}
+
+button {
+	font-family: inherit
+}
+
+:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 2px
+}
+
+.skip-link {
+	position: absolute;
+	left: 1rem;
+	top: -3rem;
+	background: var(--heading);
+	color: #fff;
+	padding: 0.65rem 1.1rem;
+	border-radius: 0 0 8px 8px;
+	z-index: 100;
+	transition: top 0.15s
+}
+
+.skip-link:focus {
+	top: 0
+}
+
+.container {
+	width: 100%;
+	max-width: calc(var(--max-width) + 2.5rem);
+	margin-inline: auto;
+	padding-inline: 1.25rem
+}
+
+@media (max-width: 560px) {
+	.container {
+		padding-inline: 1.1rem
+	}
+}
+
+.section {
+	padding: 4.5rem 0
+}
+
+.section-title {
+	font-size: clamp(1.75rem, 3vw, 2.25rem);
+	font-weight: 800
+}
+
+.section-lead {
+	color: var(--text-muted);
+	max-width: 42rem;
+	margin-top: -0.5rem
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto
+	}
+
+	* {
+		animation: none !important;
+		transition: none !important
+	}
+}
