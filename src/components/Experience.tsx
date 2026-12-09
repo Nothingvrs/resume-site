@@ -6,20 +6,30 @@ const jobs = [
 		period: 'Февраль 2020 — сейчас',
 		role: 'Автоматизация и интеграции в онлайн-школах',
 		points: [
-			'Подключение и сопровождение лендингов (PlatformLP) к процессам школ',
+			'Разработка и сопровождение лендингов, подключение к процессам школ',
 			'Автоматизация на GetCourse: импорты, процессы, сценарии',
-			'Интеграции сервисов через API и веб-хуки (Albato и др.)',
+			'Интеграции сервисов через API и веб-хуки (Albato, Telegram-боты и др.)',
 			'Через автоматизированные процессы прошли десятки тысяч заказов',
 			'Единственный фронтенд в проде: личный кабинет «АртРаскраски»',
 		],
 	},
 	{
+		company: 'PurpleSchool',
+		period: 'Обучение',
+		role: 'React и Redux Toolkit (курс с наставником)',
+		points: [
+			'Углубился в React и Redux Toolkit, практика с наставником',
+		],
+	},
+	{
 		company: 'HTML Academy',
 		period: 'Обучение',
-		role: 'Системная подготовка по фронтенду',
+		role: 'Курсы по вёрстке, JavaScript, React и PHP',
 		points: [
-			'Интенсивы и практика по HTML, CSS, JavaScript, React',
-			'Учебные проекты выросли в портфолио с демо и тестами',
+			'HTML и CSS: базовый и продвинутый уровни',
+			'JavaScript: от основ до архитектуры приложений (MVC/MVP на чистом JS)',
+			'React',
+			'PHP: базовый уровень',
 		],
 	},
 ]
@@ -29,10 +39,6 @@ export default function Experience() {
 		<section className={`section ${styles.section}`} id='experience'>
 			<div className='container'>
 				<h2 className='section-title'>Опыт</h2>
-				<p className='section-lead'>
-					Онлайн-школы дали продакшен-дисциплину. Фронтенд — то, куда иду
-					целенаправленно, и проекты выше это подтверждают.
-				</p>
 				<div className={styles.list}>
 					{jobs.map((job) => (
 						<article key={job.company} className={styles.job}>

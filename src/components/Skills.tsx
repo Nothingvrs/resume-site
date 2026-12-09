@@ -7,6 +7,7 @@ const groups = [
 			{ name: 'HTML / CSS', level: 'владею' },
 			{ name: 'JavaScript', level: 'владею' },
 			{ name: 'TypeScript', level: 'использую' },
+			{ name: 'PHP', level: 'знаком' },
 		],
 	},
 	{
@@ -44,10 +45,6 @@ export default function Skills() {
 		<section className='section' id='skills'>
 			<div className='container'>
 				<h2 className='section-title'>Навыки</h2>
-				<p className='section-lead'>
-					Без процентов — только то, чем реально пользуюсь. Маркировка: владею /
-					использую / знаком.
-				</p>
 				<div className={styles.grid}>
 					{groups.map((group) => (
 						<div key={group.title} className={styles.group}>

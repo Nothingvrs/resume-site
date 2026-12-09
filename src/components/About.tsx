@@ -1,12 +1,13 @@
 import styles from './About.module.css'
 
 const certificates = [
-	{ name: 'HTML Academy — интенсив по фронтенду', file: 'certificates/479791.pdf' },
-	{ name: 'HTML Academy — курс 2', file: 'certificates/479791 (1).pdf' },
-	{ name: 'HTML Academy — курс 3', file: 'certificates/479791 (2).pdf' },
-	{ name: 'HTML Academy — курс 4', file: 'certificates/479791 (3).pdf' },
-	{ name: 'HTML Academy — курс 5', file: 'certificates/479791 (4).pdf' },
-	{ name: 'HTML Academy — курс 6', file: 'certificates/479791(5).pdf' },
+	{ name: 'HTML Academy — HTML и CSS', file: 'certificates/479791 (1).pdf' },
+	{ name: 'HTML Academy — HTML и CSS. Продвинутый уровень', file: 'certificates/479791(5).pdf' },
+	{ name: 'HTML Academy — JavaScript. Базовый уровень', file: 'certificates/479791.pdf' },
+	{ name: 'HTML Academy — Архитектура на чистом JavaScript (MVC/MVP)', file: 'certificates/479791 (3).pdf' },
+	{ name: 'HTML Academy — React', file: 'certificates/479791 (2).pdf' },
+	{ name: 'HTML Academy — PHP. Базовый уровень', file: 'certificates/479791 (4).pdf' },
+	{ name: 'PurpleSchool — React и Redux Toolkit', file: 'certificates/purpleschool-react.png' },
 ]
 
 export default function About() {
@@ -23,9 +24,10 @@ export default function About() {
 						лендинги, автоматизация, интеграции.
 					</p>
 					<p>
-						Работая, продолжал учиться на курсах и самостоятельно. Заинтересовался
-						ИИ — дообучал CNN-модель на своём железе (MyFonts), упёрся в мощность
-						GPU, но довёл проект до рабочего сервиса.
+						Работая, продолжал учиться — курсы (HTML Academy, PurpleSchool) и свои
+						проекты как хобби. Потом заинтересовался ИИ: дообучал CNN-модель на
+						своём железе (MyFonts), упёрся в мощность GPU, но довёл проект до
+						рабочего сервиса.
 					</p>
 					<p>
 						Сейчас целенаправленно иду во фронтенд: хочу делать интерфейсы, а не
@@ -36,8 +38,8 @@ export default function About() {
 				</div>
 
 				<aside className={styles.aside}>
-					<div className={styles.photo} aria-hidden='true'>
-						<span>Фото</span>
+					<div className={styles.photo}>
+						<img src={`${base}photo.jpg`} alt='Роман Верещагин' />
 					</div>
 					<h3>Сертификаты</h3>
 					<ul className={styles.certs}>

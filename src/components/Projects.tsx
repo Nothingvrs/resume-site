@@ -7,10 +7,6 @@ export default function Projects() {
 		<section className='section' id='projects'>
 			<div className='container'>
 				<h2 className='section-title'>Проекты</h2>
-				<p className='section-lead'>
-					Кейсы с задачей, решением и результатом. Сначала сильные — с живыми демо и
-					видимым кодом.
-				</p>
 
 				<div className={styles.list}>
 					{projects.map((project) => (

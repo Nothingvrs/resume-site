@@ -8,13 +8,13 @@ export default function Hero() {
 			<div className={`container ${styles.inner}`}>
 				<p className={styles.badge}>Frontend-разработчик</p>
 				<h1 className={styles.title}>
-					Делаю адаптивные интерфейсы на React:
+					Создаю адаптивные интерфейсы на React:
 					<br />
 					от макета до деплоя
 				</h1>
 				<p className={styles.lead}>
-					6 лет в онлайн-школах: автоматизация, интеграции, работа в проде. Сейчас
-					целенаправленно во фронтенде — с реальными проектами, тестами и живыми демо.
+					Мои проекты вы можете увидеть ниже. У каждого проекта есть демо и код —
+					можно посмотреть вживую.
 				</p>
 				<div className={styles.actions}>
 					<a href='#projects' className={styles.primary}>
